@@ -1,0 +1,85 @@
+from tkinter import *
+import webbrowser
+# ======================================================================
+def say_hello():
+    mylabel.config(text="Hello, Welcome!")
+
+def change_text():
+    mylabel.config(text="Text Changed!")
+
+def my_exit():
+    exit()
+
+def open_google():
+    webbrowser.open("https://www.google.com/")
+
+# ======================================================================
+
+myframe = Tk()
+myframe.title("Ahmed Application")
+myframe.geometry("500x400")
+
+# ======================================================================
+
+mylabel = Label(myframe, text="Project on GUI", font="Helvatica 16 bold")
+mylabel.pack(pady=20)
+
+# ======================================================================
+
+btn_hello = Button(
+    myframe,
+    text="Hello",
+    fg="white",
+    bg="black",
+    font="Helvatica 12 bold",
+    padx=60,
+    pady=10,
+    command=say_hello
+)
+btn_hello.pack(pady=10)
+
+# ======================================================================
+
+btn_change = Button(
+    myframe,
+    text="Change Text",
+    fg="white",
+    bg="gray",
+    font="Helvatica 12 bold",
+    padx=40,
+    pady=10,
+    command=change_text
+)
+btn_change.pack(pady=10)
+
+# ======================================================================
+
+btn_google = Button(
+    myframe,
+    text="Google",
+    fg="black",
+    bg="lightgray",
+    font="Helvatica 12 bold",
+    padx=70,
+    pady=10,
+    command=open_google
+)
+btn_google.pack(pady=10)
+
+# ======================================================================
+
+btn_exit = Button(
+    myframe,
+    text="Exit",
+    fg="white",
+    bg="red",
+    font="Helvatica 12 bold",
+    padx=80,
+    pady=10,
+    command=my_exit
+)
+btn_exit.pack(pady=10)
+
+# ======================================================================
+
+myframe.mainloop()
